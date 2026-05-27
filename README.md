@@ -1,2 +1,5 @@
 # Install skill globally via
-bash install-skill.sh Priyammm05/flutter-engineer -g
+npx skills add https://github.com/Priyammm05/flutter-engineer -g
+
+# Check installed skill
+npx skills list -g
